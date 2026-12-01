@@ -5,7 +5,6 @@ import type { NextConfig } from "next";
 // primary/eventual hosting decision is still open, this is a parallel
 // preview path while that gets sorted out.
 const isGithubPages = process.env.GITHUB_PAGES === "true";
-const repoName = "victor-le-site";
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
@@ -19,8 +18,6 @@ const nextConfig: NextConfig = {
   ...(isGithubPages
     ? {
         output: "export",
-        basePath: `/${repoName}`,
-        assetPrefix: `/${repoName}/`,
         // Emit about/index.html instead of about.html so extensionless
         // /about/ requests resolve without relying on server-side
         // extension-guessing.
