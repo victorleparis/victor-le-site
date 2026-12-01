@@ -118,6 +118,10 @@ Victor uses **Vercel** to host web interfaces. This is a shared infrastructure r
 - Do not publish private repositories, film scripts, images or drafts to a public site without explicit approval.
 - A GitHub `AGENTS.md` file is repository-scoped; this note does not automatically apply to other repositories.
 
+## Production hosting — victorlededoisy.com
+
+GitHub Pages hosts the artist site. OVH is the registrar and provides the authoritative DNS. GitHub Pages manages the HTTPS certificate and enforces HTTPS. The Cloudflare zone is pending activation. See `WORKFLOW.md` for deployment and DNS details.
+
 ## Cross-project infrastructure — Cloudflare
 
 - Victor also uses **Cloudflare**, notably **Cloudflare R2** for object/media storage in the `victorleparis/famous` project.

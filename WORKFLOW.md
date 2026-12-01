@@ -48,7 +48,13 @@ Don't report a change as done on the strength of the build passing alone — the
 
 **Known transient failure**: the deploy step can fail with `Failed to get ID Token... Request timeout` from GitHub's own OIDC service. This is infrastructure flakiness, not a code problem — the fix is to re-run the failed job (`rerun_failed_jobs` on the run), not to change anything in the repo. Confirm the re-run actually turns green before telling anyone the site is updated.
 
-After any push, check the corresponding workflow run rather than assuming success — this repo's primary hosting decision is still open (see `next.config.ts`'s comment), and GitHub Pages here is explicitly a parallel preview path, not a guaranteed production target.
+After each push, verify that both the build and deploy jobs succeeded. For changes to the site, check the production page over HTTPS and confirm that styles and media load.
+
+### Production domain
+
+- GitHub Pages serves `https://victorlededoisy.com/` from the domain root. Build the static export for `/` so styles, scripts and media resolve at the custom domain.
+- OVH manages the registration and authoritative DNS through `dns103.ovh.net` and `ns103.ovh.net`. The apex points to the four GitHub Pages A records, and `www` is a CNAME to `victorleparis.github.io.`.
+- GitHub Pages manages TLS through the custom domain setting and Enforce HTTPS. The Cloudflare zone was prepared and is pending activation. Any DNS migration is a separate operation.
 
 ## Documentation map
 
