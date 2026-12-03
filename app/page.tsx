@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ProjectMosaic } from "@/components/home/ProjectMosaic";
 import { withBasePath } from "@/lib/base-path";
+import { CoutureSection } from "@/components/selected/CoutureSection";
 import { CollectionsSection } from "@/components/selected/CollectionsSection";
 import { FilmsSection } from "@/components/selected/FilmsSection";
 import { SoundSection } from "@/components/selected/SoundSection";
@@ -41,7 +42,7 @@ export default function HomePage() {
         </section>
 
         <LifeFragmentsSection />
-        <CollectionsSection />
+        <CoutureSection />
       </div>
 
       <div>
@@ -55,7 +56,10 @@ export default function HomePage() {
 
       <div>
         <UrlFightersSection />
-        <PrincevilleSection />
+        <section id="archive" aria-label="Archive">
+          <PrincevilleSection />
+          <CollectionsSection />
+        </section>
       </div>
 
       <div>

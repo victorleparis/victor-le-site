@@ -25,7 +25,7 @@ export const siteConfig = {
     { label: "FASHION", href: "/#collections" },
     { label: "OBJECTS & PAINTINGS", href: "/#works-space-matter" },
     { label: "SOUND", href: "/#sound" },
-    { label: "ARCHIVE", href: "/#princeville" },
+    { label: "ARCHIVE", href: "/#archive" },
     { label: "ABOUT", href: "/about" },
   ],
 

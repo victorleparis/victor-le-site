@@ -1,7 +1,5 @@
-import { collections, collectionsIntro, collectionsNames, collectionsBoards } from "@/content/selected";
+import { collectionsIntro, collectionsBoards } from "@/content/selected";
 import { listCorpusMedia, pickByName, fileDimensions } from "@/lib/media";
-import { SectionHeading } from "@/components/ui/SectionHeading";
-import { MediaFrame } from "@/components/ui/MediaFrame";
 import { CollectionLightbox } from "./CollectionLightbox";
 import styles from "./CollectionsSection.module.css";
 
@@ -12,15 +10,10 @@ export function CollectionsSection() {
     .filter((group) => group.boards.length > 0);
 
   return (
-    <section className={styles.section} id={collections.id}>
-      <SectionHeading
-        number={collections.number}
-        title={collections.title}
-        disciplines={collections.disciplines}
-      />
+    <section className={styles.section} id="fashion-archive">
+      <h2>FASHION — PREVIOUS WORKS &amp; STUDIES</h2>
       <p className={styles.intro}>{collectionsIntro}</p>
-      {groups.length > 0 ? (
-        groups.map((group) => (
+      {groups.map((group) => (
           <div className={styles.group} key={group.name}>
             <h3 className={styles.groupName}>{group.name}</h3>
             <div className={styles.boards}>
@@ -30,26 +23,22 @@ export function CollectionsSection() {
                   <CollectionLightbox
                     key={board.filename}
                     src={board.url}
-                    alt={`${collections.title} — ${group.name}`}
+                    alt={`${group.name} — ${board.filename.replace(/\.[^.]+$/, "")}`}
                     aspectRatio={dim ? `${dim.width} / ${dim.height}` : "2 / 3"}
                   />
                 );
               })}
             </div>
           </div>
-        ))
-      ) : (
-        <div className={styles.boards}>
-          {[0, 1, 2, 3].map((i) => (
-            <MediaFrame key={i} alt={collections.title} aspectRatio="2 / 3" />
-          ))}
-        </div>
-      )}
-      <p className={styles.names}>
-        {collectionsNames.map((name) => (
-          <span key={name}>{name}</span>
-        ))}
-      </p>
+      ))}
+      <div className={styles.group}>
+        <h3 className={styles.groupName}>Guardian</h3>
+        <p>Guardian 1 and Guardian 2 — wearable works.</p>
+      </div>
+      <div className={styles.group}>
+        <h3 className={styles.groupName}>Sageum B</h3>
+        <p>Study for five looks with textile figures held or manipulated by the models.</p>
+      </div>
     </section>
   );
 }

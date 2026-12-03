@@ -12,10 +12,10 @@ export function ProjectMosaic() {
     { title: "LIFE FRAGMENTS", href: "#life-fragments", image: withBasePath("/media/life-fragments/01-L1130546.jpg"), alt: "Life Fragments — photographic diary", className: styles.medium },
     { title: "FILMS", href: "#films", image: "https://i.ytimg.com/vi/k4GwVMFh1Wo/hqdefault.jpg", alt: "Films and moving image", className: styles.wide },
     { title: "URL FIGHTERS", href: "#url-fighters", image: first("url-fighters"), alt: "URL Fighters — performance archive", className: styles.medium },
-    { title: "FASHION", href: "#collections", image: first("collections"), alt: "Fashion and sculptural clothing", className: styles.medium },
+    { title: "FASHION", href: "#collections", image: withBasePath("/media/couture-001/robe-visage-002-silhouette.webp"), alt: "ROBE-VISAGE 002 — blue sculptural dress", className: styles.medium },
     { title: "OBJECTS & PAINTINGS", href: "#works-space-matter", image: first("works-space-matter"), alt: "Sculptures and paintings", className: styles.wide },
     { title: "SOUND", href: "#sound", image: first("sound"), alt: "Music and sound works", className: styles.medium },
-    { title: "ARCHIVE", href: "#princeville", image: first("princeville"), alt: "Artistic archive", className: styles.medium },
+    { title: "ARCHIVE", href: "#archive", image: first("princeville"), alt: "Artistic archive", className: styles.medium },
   ];
   return <section className={styles.mosaic} aria-label="Explore selected projects">
     {tiles.map(tile => <Link key={tile.title} href={tile.href} className={`${styles.tile ?? ""} ${tile.className ?? ""}`}>

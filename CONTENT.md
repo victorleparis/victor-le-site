@@ -639,3 +639,9 @@ For each work / asset collect:
 ## Art selection update — DECIDED 2026-11-02
 
 Public section name: **SCULPTURES, DRAWINGS & PAINTINGS**. The approved selection is recorded with exact source references in MEDIA_STATUS.md. Filename numbers are not artwork titles or dates. Use descriptive image alt text and medium/sequence captions until verified titles, years, materials, dimensions and credits are supplied.
+
+## FASHION — current exhibition and archive
+
+COUTURE 001 — SPRING / SUMMER 2027. From watercolour to wearable sculpture.
+ROBE-VISAGE 002 and 003 pair the artist’s watercolours with concept visualisations.
+Guardian, Sageum B, St Michel and Sainte are indexed in ARCHIVE → FASHION — PREVIOUS WORKS & STUDIES. Their documentation above remains the historical record.

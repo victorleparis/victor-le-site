@@ -336,3 +336,5 @@ Removed the former display positions **12** (`drawing-img2040`, source `IMG_2040
 - Instagram account verified via Metricool: `victorlededoisy`. No Instagram publication or schedule created in this update.
 
 WDYT wording corrected at Victor’s request: “You arrive. We dress you. We photograph you.” The edition page links directly to Life Fragments 日188, 30 October 2026 (`?day=2026-10-30`).
+
+COUTURE 001 uses four exhibition images in `public/media/couture-001/`. The two silhouette files are the supplied WebPs. Watercolour reproductions are cropped and light-corrected. Originals are held in `victorleparis/fashion/COUTURE_001/VISUALS/`. The blue silhouette is also the FASHION homepage tile. Add each subsequent pair to the exhibit list in `CoutureSection.tsx`. Historical boards remain at their original URLs.

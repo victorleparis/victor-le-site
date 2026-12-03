@@ -1,4 +1,6 @@
 .section {
+  background: var(--color-paper);
+  color: var(--color-ink);
   padding: var(--space-8) var(--edge-gutter);
   max-width: var(--content-max);
   margin: 0 auto;
@@ -27,7 +29,7 @@
 
 .boards {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 180px));
   gap: var(--space-4);
 }
 
