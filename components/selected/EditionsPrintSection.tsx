@@ -23,7 +23,7 @@ export function EditionsPrintSection() {
 
   return (
     <section className={styles.section} id={editionsPrint.id}>
-      <SectionHeading
+      <SectionHeading id={editionsPrint.id}
         number={editionsPrint.number}
         title={editionsPrint.title}
         years={editionsPrint.years}

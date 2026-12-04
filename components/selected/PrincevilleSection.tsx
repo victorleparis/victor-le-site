@@ -16,7 +16,7 @@ export function PrincevilleSection() {
         <div />
       )}
       <div className={styles.text}>
-        <SectionHeading
+        <SectionHeading id={princeville.id}
           number={princeville.number}
           title={princeville.title}
           years={princeville.years}

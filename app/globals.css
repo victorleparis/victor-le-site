@@ -358,3 +358,19 @@ body:has(main [aria-label="Explore selected projects"]) header>div:first-child>d
 body:has(main [aria-label="Explore selected projects"]) header{background:#0b0b0b;color:white;border-bottom:1px solid #292929}
 body:has(main [aria-label="Explore selected projects"]) header nav{background:#0b0b0b;color:white}
 }
+
+.section-share {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  margin-inline-start: .65rem;
+  vertical-align: middle;
+  color: inherit;
+  font: normal 12px/1.2 var(--font-mono);
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+figure[id^="robe-visage-"] { scroll-margin-top: 74px; }

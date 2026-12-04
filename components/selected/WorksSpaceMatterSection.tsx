@@ -7,7 +7,7 @@ import styles from "./WorksSpaceMatterSection.module.css";
 export function WorksSpaceMatterSection() {
   return (
     <section className={styles.section} id={worksSpaceMatter.id}>
-      <SectionHeading number={worksSpaceMatter.number} title={worksSpaceMatter.title} disciplines={worksSpaceMatter.disciplines} />
+      <SectionHeading id={worksSpaceMatter.id} number={worksSpaceMatter.number} title={worksSpaceMatter.title} disciplines={worksSpaceMatter.disciplines} />
       <ArtworkGallery artworks={worksSpaceMatterSelection.map((artwork) => ({ ...artwork, src: withBasePath(artwork.src) }))} />
     </section>
   );

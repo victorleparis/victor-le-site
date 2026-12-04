@@ -5,7 +5,7 @@ import styles from "./SoundSection.module.css";
 export function SoundSection() {
   return (
     <section className={styles.section} id={sound.id}>
-      <SectionHeading number={sound.number} title={sound.title} disciplines={sound.disciplines} />
+      <SectionHeading id={sound.id} number={sound.number} title={sound.title} disciplines={sound.disciplines} />
       <div className={styles.list}>
         {soundReleases.map((release) => (
           <div key={release.title}>

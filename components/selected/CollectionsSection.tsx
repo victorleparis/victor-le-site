@@ -1,3 +1,4 @@
+import { ShareLink } from "@/components/ui/ShareLink";
 import { collectionsIntro, collectionsBoards } from "@/content/selected";
 import { listCorpusMedia, pickByName, fileDimensions } from "@/lib/media";
 import { CollectionLightbox } from "./CollectionLightbox";
@@ -11,7 +12,7 @@ export function CollectionsSection() {
 
   return (
     <section className={styles.section} id="fashion-archive">
-      <h2>FASHION — PREVIOUS WORKS &amp; STUDIES</h2>
+      <h2>FASHION — PREVIOUS WORKS &amp; STUDIES<ShareLink id="fashion-archive" title="Fashion archive" /></h2>
       <p className={styles.intro}>{collectionsIntro}</p>
       {groups.map((group) => (
           <div className={styles.group} key={group.name}>

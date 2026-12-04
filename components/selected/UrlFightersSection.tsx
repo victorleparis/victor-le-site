@@ -17,7 +17,7 @@ export function UrlFightersSection() {
         )}
       </div>
       <div className={styles.text}>
-        <SectionHeading
+        <SectionHeading id={urlFighters.id}
           number={urlFighters.number}
           title={urlFighters.title}
           years={urlFighters.years}

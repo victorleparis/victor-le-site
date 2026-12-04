@@ -1,3 +1,4 @@
+import { ShareLink } from "@/components/ui/ShareLink";
 /** Public films supplied by Victor on 2026-11-14. Titles and credits to verify. */
 const films = [
   { id: "k4GwVMFh1Wo", label: "VIDEO 01" },
@@ -11,7 +12,7 @@ export function FilmsSection() {
   return (
     <section id="films" style={{padding:"clamp(48px,7vw,110px) var(--edge-gutter)",maxWidth:"var(--content-max)",margin:"0 auto",borderTop:"var(--line-hair)"}}>
       <p className="mono" style={{fontSize:11,letterSpacing:".12em",marginBottom:18}}>MOVING IMAGE / CINEMA / VIDEOCLIPS</p>
-      <h2 style={{fontSize:"clamp(52px,10vw,150px)",lineHeight:".9",letterSpacing:"-.07em",margin:"0 0 42px"}}>FILMS</h2>
+      <h2 style={{fontSize:"clamp(52px,10vw,150px)",lineHeight:".9",letterSpacing:"-.07em",margin:"0 0 42px"}}>FILMS<ShareLink id="films" title="Films" /></h2>
       <p className="mono" style={{fontSize:12,letterSpacing:".1em",marginBottom:30}}>DIRECTED BY VICTOR LE</p>
       <div style={{borderTop:"1px solid currentColor",paddingTop:20,marginBottom:40}}>
         <h3 style={{fontSize:"clamp(25px,4vw,48px)",margin:"0 0 8px"}}>VIDEOCLIP</h3>

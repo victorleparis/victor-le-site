@@ -1,3 +1,4 @@
+import { ShareLink } from "@/components/ui/ShareLink";
 import Link from "next/link";
 import { ProjectMosaic } from "@/components/home/ProjectMosaic";
 import { withBasePath } from "@/lib/base-path";
@@ -26,7 +27,7 @@ export default function HomePage() {
             <span>2026—</span>
           </div>
           <div className="we-dress__body">
-            <h2>WE DRESS<br />YOU TONIGHT</h2>
+            <h2>WE DRESS<br />YOU TONIGHT<ShareLink id="we-dress-you-tonight" title="We Dress You Tonight" /></h2>
             <div className="we-dress__statement">
               <p>You arrive.</p>
               <p>We dress you.</p>
@@ -57,6 +58,7 @@ export default function HomePage() {
       <div>
         <UrlFightersSection />
         <section id="archive" aria-label="Archive">
+          <h2 className="mono">ARCHIVE<ShareLink id="archive" title="Archive" /></h2>
           <PrincevilleSection />
           <CollectionsSection />
         </section>

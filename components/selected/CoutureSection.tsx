@@ -1,3 +1,4 @@
+import { ShareLink } from "@/components/ui/ShareLink";
 import Image from "next/image";
 import { withBasePath } from "@/lib/base-path";
 import styles from "./CoutureSection.module.css";
@@ -12,20 +13,20 @@ export function CoutureSection() {
   return (
     <section id="collections" className={styles.section} aria-labelledby="couture-title">
       <div>
-        <h2 id="couture-title">COUTURE 001</h2>
+        <h2 id="couture-title">COUTURE 001<ShareLink id="collections" title="COUTURE 001" /></h2>
         <p className="mono">SPRING / SUMMER 2027</p>
         <p className={styles.statement}>From watercolour to wearable sculpture.</p>
       </div>
       {exhibits.map((work) => {
         const base = `/media/couture-001/robe-visage-${work.id}`;
         return (
-          <figure key={work.id} className={styles.exhibit}>
+          <figure id={`robe-visage-${work.id}`} key={work.id} className={styles.exhibit}>
             <div className={styles.frame}>
               <Image unoptimized src={withBasePath(base + "-silhouette.webp")} alt={work.silhouette} width={work.width} height={work.height} />
               <Image unoptimized src={withBasePath(base + "-watercolour.webp")} alt={work.colour + " face in watercolour on paper"} width={work.paperWidth} height={work.paperHeight} />
             </div>
             <figcaption className={styles.caption}>
-              <span className="mono" id={`look-${work.id}`}>ROBE-VISAGE {work.id}</span>
+              <span className="mono" id={`look-${work.id}`}>ROBE-VISAGE {work.id}<ShareLink id={`robe-visage-${work.id}`} title={`ROBE-VISAGE ${work.id}`} /></span>
               <div role="radiogroup" aria-labelledby={`look-${work.id}`} className={styles.views}>
                 {["Silhouette", "Watercolour"].map((view) => (
                   <label key={view}>

@@ -9,7 +9,7 @@ export function L3xl3Section() {
 
   return (
     <section className={styles.section} id={l3xl3.id}>
-      <SectionHeading number={l3xl3.number} title={l3xl3.title} disciplines={l3xl3.disciplines} />
+      <SectionHeading id={l3xl3.id} number={l3xl3.number} title={l3xl3.title} disciplines={l3xl3.disciplines} />
       <div className={styles.intro}><p className={styles.subtitle}>AN OPERA IN PROGRESS</p></div>
       <div className={styles.stage}>
         {hero ? (

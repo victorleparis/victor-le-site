@@ -1,3 +1,4 @@
+import { ShareLink } from "@/components/ui/ShareLink";
 import styles from "./LifeFragmentsSection.module.css";
 import { withBasePath } from "@/lib/base-path";
 
@@ -7,7 +8,7 @@ export function LifeFragmentsSection() {
   return (
     <section className={styles.section} id="life-fragments" aria-labelledby="life-fragments-title">
       <div className={styles.meta}><span>10 — PHOTOGRAPHIC DIARY</span><span>2026—</span></div>
-      <h2 className={styles.title} id="life-fragments-title">LIFE<br />FRAGMENTS</h2>
+      <h2 className={styles.title} id="life-fragments-title">LIFE<br />FRAGMENTS<ShareLink id="life-fragments" title="Life Fragments" /></h2>
       <p className={styles.intro}>A photographic diary of everyday life.<br />People, places, encounters and accidents.<br />An ongoing archive of moments, without hierarchy.</p>
       <figure className={styles.hero}>
         {/* First verified image; the remaining curated photographs will be added after web-ready exports. */}

@@ -16,7 +16,7 @@ export function DinnerProjectSection() {
 
   return (
     <section className={styles.section} id={dinnerProject.id}>
-      <SectionHeading
+      <SectionHeading id={dinnerProject.id}
         number={dinnerProject.number}
         title={dinnerProject.title}
         years={dinnerProject.years}
