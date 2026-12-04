@@ -5,6 +5,7 @@ import styles from "./CoutureSection.module.css";
 const exhibits = [
   { id: "002", colour: "Blue", silhouette: "Blue sculptural face dress with fluorescent green socks", width: 1086, height: 1448, paperWidth: 960, paperHeight: 1210 },
   { id: "003", colour: "Yellow and orange", silhouette: "Yellow textile face sculpture with an orange outline held in both hands", width: 1024, height: 1536, paperWidth: 1060, paperHeight: 1335 },
+  { id: "004", colour: "Crimson, orange and yellow", silhouette: "Sheer face dress framed in crimson with folded golden eyes and a trailing red mesh edge", width: 1086, height: 1448, paperWidth: 1152, paperHeight: 1536 },
 ];
 
 export function CoutureSection() {

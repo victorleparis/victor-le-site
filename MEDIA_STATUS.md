@@ -337,6 +337,6 @@ Removed the former display positions **12** (`drawing-img2040`, source `IMG_2040
 
 WDYT wording corrected at Victor’s request: “You arrive. We dress you. We photograph you.” The edition page links directly to Life Fragments 日188, 30 October 2026 (`?day=2026-10-30`).
 
-COUTURE 001 uses four exhibition images in `public/media/couture-001/`. The two silhouette files are the supplied WebPs. Watercolour reproductions are cropped and light-corrected. Originals are held in `victorleparis/fashion/COUTURE_001/VISUALS/`. The blue silhouette is also the FASHION homepage tile. Add each subsequent pair to the exhibit list in `CoutureSection.tsx`. Historical boards remain at their original URLs.
+COUTURE 001 uses six exhibition images in `public/media/couture-001/`. The three silhouette files are the supplied WebPs. Watercolours 002 and 003 are cropped and light-corrected. Number 004 preserves the supplied framing. Originals are held in `victorleparis/fashion/COUTURE_001/VISUALS/`. The blue silhouette is also the FASHION homepage tile. Add each subsequent pair to the exhibit list in `CoutureSection.tsx`. Historical boards remain at their original URLs.
 
 Each look opens on the full silhouette. The Silhouette / Watercolour controls beneath it switch views in the same frame, independently for each look.

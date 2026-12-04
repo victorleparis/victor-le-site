@@ -643,5 +643,5 @@ Public section name: **SCULPTURES, DRAWINGS & PAINTINGS**. The approved selectio
 ## FASHION — current exhibition and archive
 
 COUTURE 001 — SPRING / SUMMER 2027. From watercolour to wearable sculpture.
-ROBE-VISAGE 002 and 003 pair the artist’s watercolours with concept visualisations.
+ROBE-VISAGE 002, 003 and 004 pair the artist’s watercolours with concept visualisations.
 Guardian, Sageum B, St Michel and Sainte are indexed in ARCHIVE → FASHION — PREVIOUS WORKS & STUDIES. Their documentation above remains the historical record.
